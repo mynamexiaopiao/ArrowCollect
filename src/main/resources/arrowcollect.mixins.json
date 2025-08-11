@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.xiaopiao.arrowcollect.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BowItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

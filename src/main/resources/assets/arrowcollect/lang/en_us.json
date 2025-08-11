@@ -1,0 +1,13 @@
+{
+  "itemGroup.arrowcollect": "Example Mod Tab",
+  "block.arrowcollect.example_block": "Example Block",
+  "item.arrowcollect.example_item": "Example Item",
+
+  "arrowcollect.configuration.title": "ArrowCollect Configs",
+  "arrowcollect.configuration.section.arrowcollect.common.toml": "ArrowCollect Configs",
+  "arrowcollect.configuration.section.arrowcollect.common.toml.title": "ArrowCollect Configs",
+  "arrowcollect.configuration.items": "Item List",
+  "arrowcollect.configuration.logDirtBlock": "Log Dirt Block",
+  "arrowcollect.configuration.magicNumberIntroduction": "Magic Number Text",
+  "arrowcollect.configuration.magicNumber": "Magic Number"
+}
